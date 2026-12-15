@@ -202,13 +202,12 @@ const QUESTIONS = [
     q: "Qu'est-ce qu'un trouble musculo-squelettique (TMS) ?",
     choices: [
       "Une fracture consécutive à une chute sur le lieu de travail",
-      "Une atteinte des tissus mous autour des articulations — muscles, tendons, nerfs — que le travail peut provoquer ou aggraver",
+      "Une affection qui touche les articulations, muscles, tendons, nerfs que le travail peut provoquer ou aggraver",
       "Une maladie exclusivement liée à l'âge, sans rapport avec l'activité professionnelle",
       "Une affection de la peau causée par le contact avec des produits chimiques"
     ],
     answer: 1,
-    expl: "Les TMS affectent les tissus mous : muscles, tendons et nerfs des membres supérieurs et inférieurs, ainsi que le bas du dos. L'activité professionnelle joue un rôle dans leur apparition, leur maintien ou leur aggravation. Les zones les plus touchées sont le dos, l'épaule, le coude, le poignet et la main.",
-    ref: "Source externe : INRS, dossier « Troubles musculosquelettiques »"
+    expl: "Les TMS touchent les muscles, tendons et nerfs des membres supérieurs et inférieurs, ainsi que le bas du dos. Par exemple, une douleur au poignet qui revient après une série de vissages peut être un signe de TMS. Certains gestes ou certaines positions de travail peuvent provoquer ou aggraver ces troubles."
   },
   {
     q: "Quelle place les TMS occupent-ils parmi les maladies professionnelles reconnues en France ?",
@@ -219,13 +218,13 @@ const QUESTIONS = [
       "Ils représentent à eux seuls plus de 80 % des maladies professionnelles reconnues"
     ],
     answer: 3,
-    expl: "Les TMS constituent de loin le premier poste de maladies professionnelles reconnues en France, tous secteurs confondus. Ils ne concernent pas que le bâtiment ou la logistique : l'électricité et l'automatisme cumulent gestes précis répétés, travail bras levés et postures contraintes en armoire.",
+    expl: "Les TMS constituent le premier poste de maladies professionnelles reconnues en France, tous secteurs confondus. L'électricien et l'automaticien cumulent des gestes répétés, du travail à bras levés et des postures difficiles à tenir en armoire.",
     ref: "Source externe : INRS, dossier TMS"
   },
   {
     q: "Un TMS a-t-il généralement une cause unique ?",
     choices: [
-      "Non : il résulte d'une combinaison de facteurs biomécaniques, organisationnels, psychosociaux et d'ambiance physique",
+      "Non : il arrive souvent à cause d'une combinaison de facteurs biomécaniques, organisationnels, psychosociaux et d'ambiance physique",
       "Oui : c'est presque toujours le port d'une charge trop lourde",
       "Oui : c'est une mauvaise posture ponctuelle qui déclenche le trouble",
       "Non, mais seuls les facteurs individuels comme l'âge jouent réellement"
@@ -243,20 +242,19 @@ const QUESTIONS = [
       "Adapter le geste et l'organisation en même temps, sans hiérarchie particulière"
     ],
     answer: 2,
-    expl: "Le Code du travail impose d'abord d'éviter le recours à la manutention manuelle, notamment par des équipements mécaniques. Vient ensuite l'organisation — alternance des tâches, temps de récupération, hauteur de travail. L'adaptation du geste est utile, mais elle ne compense pas un poste mal organisé.",
-    ref: "Source externe : Code du travail, art. R4541-3 et R4541-4"
+    expl: "Vous devez éviter au maximum le recours à la manutention manuelle, notamment grâce à des équipements mécaniques. Vient ensuite l'organisation : alternance des tâches, temps de récupération, hauteur de travail. L'adaptation du geste est importante, mais elle ne compense pas un poste mal organisé.",
+    ref: "Source externe : Code du travail"
   },
   {
-    q: "Que fixe l'article R4541-9 du Code du travail concernant le port habituel de charges ?",
+    q: "Vous devez câbler plusieurs petits coffrets posés au sol. Ils sont légers, mais vous restez penché. Que changez-vous en priorité ?,
     choices: [
-      "Une charge recommandée de 55 kg à atteindre pour tout salarié formé",
-      "Un plafond de 55 kg au-delà duquel l'aptitude du médecin du travail est requise, sans jamais dépasser 105 kg",
-      "Une interdiction générale de porter plus de 15 kg",
-      "Aucune limite chiffrée : tout relève de l'appréciation du salarié"
+      "Je travaille à genoux et je change souvent de position.",
+      "Je pose les coffrets sur un établi réglé à ma hauteur.",
+      "Je garde les coffrets au sol et je me redresse entre deux coffrets.",
+      "Je rapproche mes outils pour limiter les allers-retours."
     ],
-    answer: 1,
-    expl: "Ce sont des plafonds absolus, pas des objectifs. Ils ne s'appliquent qu'en dernier recours, lorsque la manutention manuelle est inévitable et que les aides mécaniques ne peuvent pas être mises en œuvre. L'INRS recommande des valeurs très inférieures, et la répétition compte autant que le poids unitaire.",
-    ref: "Source externe : Code du travail, art. R4541-9"
+    answer: 2,
+    expl: "Même avec un coffret léger, rester penché longtemps fatigue le dos. Réglez la hauteur de l'établi pour travailler près de vous, sans courber le dos ni lever les épaules."
   },
   {
     q: "Vous devez déplacer un touret de câble lourd et encombrant sur un chantier. Quel est le bon réflexe ?",
@@ -271,28 +269,28 @@ const QUESTIONS = [
     ref: "Source externe : Code du travail, art. R4541-3 ; recommandations INRS"
   },
   {
-    q: "Pourquoi une charge tenue bras tendus est-elle particulièrement délivrante pour le dos ?",
+    q: "Pourquoi une charge tenue bras tendus est-elle particulièrement difficile pour le dos ?",
     choices: [
-      "Parce que la contrainte sur les lombaires augmente fortement avec l'éloignement de la charge par rapport au corps",
+      "Parce que la force exercée sur les lombaires augmente fortement avec l'éloignement de la charge par rapport au corps",
       "Parce que l'effort est mal réparti entre les deux mains",
       "Parce que les bras se fatiguent avant le dos, ce qui masque le risque",
       "Ce n'est pas exact : la position des bras n'a pas d'incidence sur le dos"
     ],
     answer: 0,
-    expl: "Plus la charge est éloignée du corps, plus le bras de levier est important et plus la contrainte sur les vertèbres lombaires augmente. Rapprocher la charge du corps avant de la soulever est l'un des gestes qui change le plus la donne, avec le fait de pivoter en déplaçant les pieds plutôt qu'en vrillant le tronc.",
-    ref: "Source externe : recommandations INRS sur la prévention des risques liés à l'activité physique"
+    expl: "Plus la charge est éloignée du corps, plus le bras de levier est important et plus la contrainte sur les lombaires augmente. Rapprocher la charge du corps avant de la soulever est l'un des gestes qui change le plus la donne, avec le fait de pivoter en déplaçant les pieds plutôt qu'en tournant directement le haut du corps.",
+    ref: "Source externe : recommandations INRS"
   },
   {
     q: "Parmi ces signes, lequel doit vous amener à consulter sans attendre ?",
     choices: [
-      "Une courbature généralisée le lendemain d'une journée inhabituellement physique",
+      "Une courbature généralisée le lendemain d'une journée plus physique que d'habitude",
       "Une légère fatigue en fin de semaine",
       "Des fourmillements ou un engourdissement persistants dans la main et les doigts",
       "Une raideur qui disparaît après quelques minutes d'échauffement"
     ],
     answer: 2,
-    expl: "Fourmillements, engourdissement, perte de force, douleur qui revient toujours au même endroit ou qui persiste le soir et le week-end sont des signaux d'alerte. Un TMS s'installe lentement : la gêne devient douleur à l'effort, puis douleur permanente. Plus la prise en charge est précoce, meilleures sont les chances de récupération.",
-    ref: "Source externe : INRS. Ce quiz est une sensibilisation et ne remplace pas un avis médical."
+    expl: "Fourmillements, engourdissement, perte de force, douleur qui revient toujours au même endroit ou qui persiste le soir et le week-end sont des signaux d'alerte. Un TMS s'installe lentement : la gêne devient douleur à l'effort, avant de devenir permanente. Plus vite elle est prise en charge, meilleures sont les chances de récupération.",
+    ref: "Source externe : INRS"
   },
   {
     q: "Vous ressentez depuis plusieurs semaines une douleur à l'épaule après les chantiers de câblage en armoire haute. Qui pouvez-vous solliciter ?",
@@ -303,20 +301,20 @@ const QUESTIONS = [
       "Le médecin du travail, que vous pouvez saisir à tout moment, la consultation étant confidentielle"
     ],
     answer: 3,
-    expl: "Le médecin du travail peut être sollicité à tout moment, sans passer par la hiérarchie, et l'échange est confidentiel. Une difficulté signalée tôt débouche souvent sur un aménagement du poste plutôt que sur une inaptitude. L'employeur, de son côté, s'assure des aptitudes médicales à la tenue du poste.",
-    ref: "Ancré MASE v2024 (exigence 2.2.3 : aptitudes médicales) ; source externe : Code du travail"
+    expl: "Le médecin du travail peut être sollicité à tout moment, sans passer par la hiérarchie, et l'échange est confidentiel. Une difficulté signalée tôt débouche souvent sur un aménagement du poste. L'employeur, de son côté, s'assure des aptitudes médicales à la tenue du poste.",
+    ref: "Source externe : Code du travail"
   },
   {
-    q: "Trois techniciens signalent des douleurs d'épaule après le même type de chantier. Comment faut-il traiter cette information ?",
+    q: "Vous avez signalé une gêne à la main pendant le sertissage. Quelle précision aidera le plus votre chef d'équipe à trouver une solution ?",
     choices: [
-      "Comme une coïncidence : chacun a une morphologie et des antécédents différents",
-      "Comme une donnée strictement médicale, à ne pas faire circuler dans l'entreprise",
-      "Comme une remontée SSE qui alimente l'analyse des risques et le bilan de chantier",
-      "Comme un motif d'inaptitude à envisager pour les trois personnes concernées"
+      "J'avais autant de cosses à sertir que sur le chantier précédent.",
+      "J'ai commencé le câblage de cette armoire en arrivant ce matin.",
+      "Depuis une demi-heure, je dois serrer encore plus fort la pince, à chaque cosse",
+      "J'utilise le même modèle de pince que les autres techniciens."
     ],
     answer: 2,
-    expl: "Une douleur récurrente sur un même type de tâche renseigne sur le poste, pas sur les personnes. Le référentiel demande que l'analyse des risques couvre la santé physique et mentale, et que le bilan de fin de chantier s'appuie sur les remontées du personnel. C'est une contrainte de poste à corriger, pas une fatalité individuelle.",
-    ref: "Ancré MASE v2024 (exigences 1.1, 3.1 et 3.4)"
+    expl: "Signalez la gêne dès qu'elle apparaît. Précisez le geste, l'outil utilisé, le niveau d'effort et sa durée. Ici, votre chef d'équipe peut vérifier avec vous si la pince est adaptée et comment alterner les tâches.",
+    ref: "MASE v2024"
   }
 ];
 
